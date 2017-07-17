@@ -3,7 +3,7 @@ Migration ain't bad!
 1) Make sure your main plugin file has something looking like this -- shouldn't need manual `require`'s or other safety checks anymore.
 ```
 require_once 'vendor/autoload.php';
-require_once 'app/class-video-core.php';
+require_once 'app/class-plugin.php';
 WordPress Phoenix\Example\Plugin::run( __FILE__ );
 ```
 
